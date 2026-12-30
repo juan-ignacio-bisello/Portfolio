@@ -4,6 +4,7 @@ import { Proyect } from './components/Proyects'
 import { Presentation } from './components/Presentation'
 import { SkillsContent } from './components/SkillsContent'
 import { Experience } from './components/Experience'
+import { Education } from './components/Education'
 
 export const PortfolioApp = () => {
   const [language, setLanguage] = useState('en');
@@ -15,6 +16,7 @@ export const PortfolioApp = () => {
         <Experience language={language} />
         <Proyect language={language} />
         <SkillsContent language={language} />
+        <Education language={language} />
     </>
   )
 }

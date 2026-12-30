@@ -2,11 +2,11 @@ export const projects = [
   {
     id: "loa",
     title: {
-      es: "Sistema de Gestión de Ventas y CRM Empresarial (LOA)",
-      en: "Sales Management System and Enterprise CRM (LOA)"
+      es: "LOA: Sistema de Ventas y CRM Multi-sucursal",
+      en: "LOA: Multi-branch Sales System and CRM"
     },
     role: {
-      es: "Arquitecto y Desarrollador Fullstack Lead",
+      es: "Arquitecto y Desarrollador Full Stack Lead",
       en: "Architect & Lead Full Stack Developer"
     },
     description: {
@@ -39,7 +39,7 @@ export const projects = [
         en: "Communication and User Experience: Real-time notifications and bidirectional synchronization with WebSockets (Socket.io), agile barcode/QR readings from the browser (ZXing/Html5-qrcode), and dynamic generation of PDF receipts."
       }
     ],
-    stack: ["TypeScript", "React 19", "Express 5", "PostgreSQL", "@tanstack/react-query", "@reduxjs/toolkit", "Tailwind CSS", "socket.io-client", "Jest/Vitest", "Google Cloud Vision API", "MercadoPago API", "html5-qrcode", "@zxing/library"],
+    stack: ["TypeScript", "React 19", "Node.js", "Express 5", "PostgreSQL", "@tanstack/react-query", "@reduxjs/toolkit", "Tailwind CSS", "socket.io-client", "Jest/Vitest", "Google Cloud Vision API", "MercadoPago API", "html5-qrcode", "@zxing/library"],
     images: {
       desktop: "",
       mobile: ""
@@ -54,7 +54,7 @@ export const projects = [
       en: "Serendipia E-commerce"
     },
     role: {
-      es: "Desarrollador Fullstack",
+      es: "Desarrollador Full Stack",
       en: "Full Stack Developer"
     },
     description: {

@@ -7,29 +7,29 @@ export const experience = [
       en: "February 2026 – Present"
     },
     role: {
-      es: "Desarrollador Fullstack",
-      en: "Full Stack Engineer"
+      es: "Desarrollador Full Stack",
+      en: "Full Stack Developer"
     },
     description: {
-      es: "Desarrollador Fullstack en una start-up tecnológica, liderando la migración de arquitecturas locales hacia infraestructuras en la nube y el desarrollo de paneles analíticos comerciales potenciados por Inteligencia Artificial.",
-      en: "Full Stack Engineer at a tech start-up, leading the migration of local architectures to cloud infrastructures and the development of commercial analytics dashboards powered by Artificial Intelligence."
+      es: "Desarrollo de dashboards de analítica comercial sobre resultados de modelos de IA, APIs en Python (FastAPI) e infraestructura en AWS para una start-up tecnológica.",
+      en: "Development of commercial analytics dashboards based on AI model results, Python APIs (FastAPI), and AWS infrastructure for a tech start-up."
     },
     achievements: [
       {
-        es: "Diseño e implementación de interfaces escalables utilizando React, Next.js, TypeScript y Tailwind CSS.",
-        en: "Design and implementation of scalable interfaces using React, Next.js, TypeScript, and Tailwind CSS."
+        es: "Diseño e implementación de interfaces modulares utilizando React, Next.js, TypeScript y Tailwind CSS.",
+        en: "Design and implementation of modular interfaces using React, Next.js, TypeScript, and Tailwind CSS."
       },
       {
-        es: "Integración de la librería Recharts para dashboards interactivos de métricas comerciales en tiempo real a partir de respuestas JSON complejas de modelos de IA.",
-        en: "Integration of the Recharts library for interactive real-time business metrics dashboards based on complex JSON responses from AI models."
+        es: "Construcción de dashboards interactivos de Business Intelligence (BI) con Recharts, que muestran métricas comerciales en tiempo real a partir de las respuestas JSON de modelos de IA.",
+        en: "Development of interactive Business Intelligence (BI) dashboards with Recharts, showing real-time business metrics from the JSON responses of AI models."
       },
       {
         es: "Desarrollo y refactorización de endpoints robustos y asíncronos en Python utilizando FastAPI y Pydantic, garantizando validaciones estrictas y mitigación de excepciones en runtime.",
         en: "Development and refactoring of robust, asynchronous endpoints in Python using FastAPI and Pydantic, ensuring strict validation and runtime exception mitigation."
       },
       {
-        es: "Modelado relacional con PostgreSQL en AWS RDS para centralizar los sistemas de mensajería (Chat Memory) en la nube.",
-        en: "Relational modeling with PostgreSQL on AWS RDS to centralize messaging systems (Chat Memory) in the cloud."
+        es: "Modelado relacional con PostgreSQL en AWS RDS para centralizar el historial de chats en la nube.",
+        en: "Relational modeling with PostgreSQL on AWS RDS to centralize chat history in the cloud."
       },
       {
         es: "Orquestación de despliegues multi-entorno serverless mediante AWS Amplify, AWS Lambda y Amazon API Gateway.",
@@ -53,7 +53,7 @@ export const experience = [
       en: "May 2025 – Present"
     },
     role: {
-      es: "Desarrollador Fullstack Freelance",
+      es: "Desarrollador Full Stack Freelance",
       en: "Freelance Full Stack Developer"
     },
     description: {
@@ -61,6 +61,10 @@ export const experience = [
       en: "Comprehensive design, development, and deployment of custom software applications for private and commercial clients."
     },
     achievements: [
+      {
+        es: "Liderazgo del diseño, el desarrollo y la puesta en producción de LOA, un sistema de ventas y CRM multi-sucursal con React 19, TypeScript, Express 5 y PostgreSQL.",
+        en: "Led the design, development, and production launch of LOA, a multi-branch sales system and CRM built with React 19, TypeScript, Express 5, and PostgreSQL."
+      },
       {
         es: "Desarrollo integral utilizando el stack MERN (MongoDB, Express, React, Node.js) y PostgreSQL.",
         en: "End-to-end development using the MERN stack (MongoDB, Express, React, Node.js) and PostgreSQL."

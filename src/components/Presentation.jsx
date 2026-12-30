@@ -12,15 +12,15 @@ export const Presentation = ({ language, setLanguage }) => {
   const dict = {
     es: {
       greeting: "¡Hola! Soy Ignacio",
-      subtitle: "Full Stack Engineer & Cloud Solutions Developer ",
-      specialization: "especializado en diseñar sistemas comerciales distribuidos de alta concurrencia, automatización de infraestructura en la nube y optimización de procesos de negocio.",
-      location: "Basado en Buenos Aires, Argentina."
+      subtitle: "Desarrollador Full Stack",
+      specialization: "con experiencia en el ciclo completo de aplicaciones web: interfaz, backend, base de datos y despliegue en la nube.",
+      location: "Basado en Luján, Buenos Aires, Argentina."
     },
     en: {
       greeting: "Hi! I'm Ignacio",
-      subtitle: "Full Stack Engineer & Cloud Solutions Developer ",
-      specialization: "specialized in designing high-concurrency distributed systems, cloud infrastructure automation, and business process optimization.",
-      location: "Based in Buenos Aires, Argentina."
+      subtitle: "Full Stack Developer",
+      specialization: "with experience across the full web application lifecycle: frontend, backend, databases, and cloud deployment.",
+      location: "Based in Luján, Buenos Aires, Argentina."
     }
   };
 
