@@ -85,7 +85,7 @@ export const projects = [
       desktopSecondary: "https://res.cloudinary.com/dfuwdpual/image/upload/v1752680003/Serendipia_adminPanel_lxfga3.jpg",
       mobile: "https://res.cloudinary.com/dfuwdpual/image/upload/v1752678467/Serendipia_2_emovtx.jpg"
     },
-    liveLink: "https://serendipia.onrender.com/",
+    liveLink: null,
     githubLink: null
   }
 ];
